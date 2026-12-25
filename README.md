@@ -26,6 +26,8 @@ This repository documents my journey of learning web development through lecture
 |---|---|---|
 | 01 | HTML Fundamentals and Basic Document Structure | Completed |
 | 02 | Building My First Website with HTML, CSS and JavaScript | Completed |
+| 03 | HTML Basic Structure, Meta Tags and External File Linking | Completed |
+| 04 | HTML Headings, Paragraphs and Hyperlinks | Completed |
 
 ## 📂 Repository Structure
 
@@ -42,12 +44,36 @@ web-development/
 │   ├── script.js
 │   └── README.md
 │
+├── 03-html-basic-structure/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── README.md
+│
+├── 04-headings-and-paragraphs/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── README.md
+│
 ├── Projects/
+│   ├── README.md
+│   └── bookmark-manager/
+│       ├── index.html
+│       ├── style.css
+│       ├── script.js
+│       └── README.md
 │
 └── README.md
 ```
 
 Each lecture folder contains its own code, practice exercises, and README documenting the concepts covered and learning progress.
+
+## 🚀 Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Bookmark Manager](./Projects/bookmark-manager/) | A simple webpage for organising frequently visited website links. | HTML, CSS, JavaScript |
 
 ## 📖 Learning Approach
 
