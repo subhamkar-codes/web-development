@@ -28,6 +28,7 @@ This repository documents my journey of learning web development through lecture
 | 02 | Building My First Website with HTML, CSS and JavaScript | Completed |
 | 03 | HTML Basic Structure, Meta Tags and External File Linking | Completed |
 | 04 | HTML Headings, Paragraphs and Hyperlinks | Completed |
+| 05 | Images, Lists and Tables in HTML | Completed |
 
 ## 📂 Repository Structure
 
@@ -54,6 +55,13 @@ web-development/
 │   ├── index.html
 │   ├── style.css
 │   ├── script.js
+│   └── README.md
+│
+├── 05-images-lists-and-tables/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── leetcode.png
 │   └── README.md
 │
 ├── Projects/
@@ -88,6 +96,6 @@ Each lecture folder contains its own code, practice exercises, and README docume
 
 I'm a BCA student passionate about programming, software development, and problem-solving.
 
-Currently exploring Java, DSA, SQL, Spring Boot, and Web Development.
+Currently exploring Web Development and building projects while strengthening my programming fundamentals.
 
 **GitHub:** [@subhamkar-codes](https://github.com/subhamkar-codes)
