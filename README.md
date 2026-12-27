@@ -29,6 +29,7 @@ This repository documents my journey of learning web development through lecture
 | 03 | HTML Basic Structure, Meta Tags and External File Linking | Completed |
 | 04 | HTML Headings, Paragraphs and Hyperlinks | Completed |
 | 05 | Images, Lists and Tables in HTML | Completed |
+| 06 | SEO and Core Web Vitals | Completed |
 
 ## 📂 Repository Structure
 
@@ -62,6 +63,10 @@ web-development/
 │   ├── style.css
 │   ├── script.js
 │   ├── leetcode.png
+│   └── README.md
+│
+├── 06-seo-and-core-web-vitals/
+│   ├── index.html
 │   └── README.md
 │
 ├── Projects/
