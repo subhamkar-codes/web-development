@@ -30,6 +30,8 @@ This repository documents my journey of learning web development through lecture
 | 04 | HTML Headings, Paragraphs and Hyperlinks | Completed |
 | 05 | Images, Lists and Tables in HTML | Completed |
 | 06 | SEO and Core Web Vitals | Completed |
+| 07 | Forms and Input Tags in HTML | Completed |
+| 08 | Inline and Block Elements in HTML | Completed |
 
 ## 📂 Repository Structure
 
@@ -67,6 +69,15 @@ web-development/
 │
 ├── 06-seo-and-core-web-vitals/
 │   ├── index.html
+│   └── README.md
+│
+├── 07-forms-and-input-tags/
+│   ├── index.html
+│   └── README.md
+│
+├── 08-inline-and-block-elements/
+│   ├── index.html
+│   ├── style.css
 │   └── README.md
 │
 ├── Projects/
