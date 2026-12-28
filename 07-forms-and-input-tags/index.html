@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 7</title>
+</head>
+
+<body>
+    In this Lecture we will learn about forms and input tags
+    <h1>Form to apply hell invitation</h1>
+    <form action="post">
+        <div>
+            <label for="username">Enter ur username: </label>
+            <input type="text" id="username" name="username" placeholder="enter ur username" autofocus required>
+        </div>
+
+        <div>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="banana" name="gender" value="banana">
+            <label for="banana">Banana</label>
+        </div>
+
+
+        <div>
+            <input type="checkbox" id="8 hours" name="SleepCycle" value="yes">
+            <label for="SleepCycle">Fix your Sleep SleepCycle</label>
+        </div>
+
+        <div>
+            <label for="comment">Enter your comment</label>
+            <br>
+            <textarea name="comment" rows="4" cols="50">welcome to subham's tuition here we fix your sleep SleepCycle max sleep 2 hours min 0
+            </textarea>
+        </div>
+
+
+        <div>
+            <select name="sleep hours">
+                <option value="2 hours">2 hours</option>
+                <option value="1 hours">1 hours</option>
+                <option value="0">0</option>
+
+            </select>
+        </div>
+
+    </form>
+</body>
+
+</html>
