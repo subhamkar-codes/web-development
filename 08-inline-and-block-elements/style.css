@@ -1,0 +1,20 @@
+body{
+    background-color: navy;
+    color: aliceblue;
+}
+p{
+    background-color: black;
+    color: white;
+}
+a{
+    color: chocolate;
+}
+div{
+    background-color: yellow;
+    color: rgb(0, 0, 0);
+}
+
+span{
+    background-color: bisque;
+     color: rgb(0, 0, 0);
+}
