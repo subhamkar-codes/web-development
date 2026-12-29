@@ -32,6 +32,7 @@ This repository documents my journey of learning web development through lecture
 | 06 | SEO and Core Web Vitals | Completed |
 | 07 | Forms and Input Tags in HTML | Completed |
 | 08 | Inline and Block Elements in HTML | Completed |
+| 09 | IDs and Classes in HTML | Completed |
 
 ## 📂 Repository Structure
 
@@ -78,6 +79,13 @@ web-development/
 ├── 08-inline-and-block-elements/
 │   ├── index.html
 │   ├── style.css
+│   ├── script.js
+│   └── README.md
+│
+├── 09-ids-and-classes/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
 │   └── README.md
 │
 ├── Projects/
