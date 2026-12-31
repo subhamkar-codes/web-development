@@ -34,6 +34,7 @@ This repository documents my journey of learning web development through lecture
 | 08 | Inline and Block Elements in HTML | Completed |
 | 09 | IDs and Classes in HTML | Completed |
 | 10 | Video, Audio and Media in HTML | Completed |
+| 11 | Semantic Tags in HTML | Completed |
 
 ## 📂 Repository Structure
 
@@ -86,7 +87,6 @@ web-development/
 ├── 09-ids-and-classes/
 │   ├── index.html
 │   ├── style.css
-│   ├── script.js
 │   └── README.md
 │
 ├── 10-video-audio-and-media/
@@ -95,6 +95,10 @@ web-development/
 │   ├── DanzaKurdo.mpeg
 │   ├── HellKing.jpg
 │   ├── HellRuleBook.pdf
+│   └── README.md
+│
+├── 11-semantic-tags-in-html/
+│   ├── index.html
 │   └── README.md
 │
 ├── Projects/
