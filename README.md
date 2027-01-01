@@ -35,6 +35,7 @@ This repository documents my journey of learning web development through lecture
 | 09 | IDs and Classes in HTML | Completed |
 | 10 | Video, Audio and Media in HTML | Completed |
 | 11 | Semantic Tags in HTML | Completed |
+| 12 | HTML Entities, Code Tags and More | Completed |
 
 ## 📂 Repository Structure
 
@@ -98,6 +99,10 @@ web-development/
 │   └── README.md
 │
 ├── 11-semantic-tags-in-html/
+│   ├── index.html
+│   └── README.md
+│
+├── 12-entities-code-and-more/
 │   ├── index.html
 │   └── README.md
 │
