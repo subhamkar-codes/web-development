@@ -36,6 +36,7 @@ This repository documents my journey of learning web development through lecture
 | 10 | Video, Audio and Media in HTML | Completed |
 | 11 | Semantic Tags in HTML | Completed |
 | 12 | HTML Entities, Code Tags and More | Completed |
+| 13 | Introduction to CSS | Completed |
 
 ## 📂 Repository Structure
 
@@ -104,6 +105,11 @@ web-development/
 │
 ├── 12-entities-code-and-more/
 │   ├── index.html
+│   └── README.md
+│
+├── 13-introduction-to-css/
+│   ├── index.html
+│   ├── style.css
 │   └── README.md
 │
 ├── Projects/
